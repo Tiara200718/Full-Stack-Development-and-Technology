@@ -6,7 +6,7 @@
 
 <p align="center">
   **CS23403 · FULL STACK TECHNOLOGIES**
-  <br>
+
   *Exploring the art of building the web, one concept at a time.*
 </p>
 
@@ -76,7 +76,7 @@ Writing, testing and managing code.
 </p>
 
 | Stage | Learning Area |
-|:---:|---|
+|:---:|:---|
 | 01 | Web Development Fundamentals |
 | 02 | HTML, CSS and JavaScript |
 | 03 | Frontend Development |
@@ -125,6 +125,6 @@ Writing, testing and managing code.
 
 <p align="center">
   Made with ♡, curiosity and code.
-  <br>
+
   **FULL STACK TECHNOLOGIES · 2026–2027**
 </p>
