@@ -1,13 +1,15 @@
 # ✦ MY FULL STACK DEVELOPMENT JOURNAL ✦
 
 <p align="center">
-  <img src="../assets/Full-%20Stack%20Course.jfif" width="100%" alt="Full Stack Development Banner">
+  <img src="assets/Full-%20Stack%20Course.jfif" width="100%" alt="Full Stack Development Banner">
 </p>
 
 <p align="center">
-  **CS23403 · FULL STACK TECHNOLOGIES**
+  <strong>CS23403 · FULL STACK TECHNOLOGIES</strong>
+</p>
 
-  *Exploring the art of building the web, one concept at a time.*
+<p align="center">
+  <em>Exploring the art of building the web, one concept at a time.</em>
 </p>
 
 <p align="center">
@@ -40,7 +42,7 @@ From understanding the fundamentals of HTML, CSS and JavaScript to exploring bac
 ## ✧ THE TECHNOLOGY UNIVERSE
 
 <p align="center">
-  <img src="../assets/Futuristic%20Big%20Data%20Cloud%20Storage%20by%20Zinetron%20_%20Creative%20Market.jfif" width="90%" alt="Technology Universe">
+  <img src="assets/Futuristic%20Big%20Data%20Cloud%20Storage%20by%20Zinetron%20_%20Creative%20Market.jfif" width="90%" alt="Technology Universe">
 </p>
 
 ### 💻 FRONTEND DEVELOPMENT
@@ -72,7 +74,7 @@ Writing, testing and managing code.
 ## ✦ MY LEARNING ROADMAP
 
 <p align="center">
-  <img src="../assets/download.jfif" width="90%" alt="Full Stack Development Learning Roadmap">
+  <img src="assets/download.jfif" width="90%" alt="Full Stack Development Learning Roadmap">
 </p>
 
 | Stage | Learning Area |
@@ -91,7 +93,7 @@ Writing, testing and managing code.
 ## 📖 JOURNAL CONTENTS
 
 <p align="center">
-  <img src="../assets/Best%20study%20setup%20ideas%20for%20students%2C%20including%20aesthetic%20desk%20setup%2C%20budget%20study%20table%20inspiration%20and%20productive%20study%20space%20tips_.jfif" width="80%" alt="Study and Coding Journal">
+  <img src="assets/Best%20study%20setup%20ideas%20for%20students%2C%20including%20aesthetic%20desk%20setup%2C%20budget%20study%20table%20inspiration%20and%20productive%20study%20space%20tips_.jfif" width="80%" alt="Study and Coding Journal">
 </p>
 
 ### EXPERIMENT 01
@@ -114,17 +116,19 @@ Writing, testing and managing code.
 ---
 
 <p align="center">
-  <img src="../assets/588775351332459504.jfif" width="75%" alt="Developer Journey">
+  <img src="assets/588775351332459504.jfif" width="75%" alt="Developer Journey">
 </p>
 
 <h3 align="center">✦ THE JOURNEY OF A DEVELOPER ✦</h3>
 
 <p align="center">
-  *"Every expert was once a beginner. Every great application started with a single line of code."*
+  <em>"Every expert was once a beginner. Every great application started with a single line of code."</em>
 </p>
 
 <p align="center">
   Made with ♡, curiosity and code.
+</p>
 
-  **FULL STACK TECHNOLOGIES · 2026–2027**
+<p align="center">
+  <strong>FULL STACK TECHNOLOGIES · 2026–2027</strong>
 </p>
