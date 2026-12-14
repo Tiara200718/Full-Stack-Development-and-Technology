@@ -1,18 +1,18 @@
 # ✦ MY FULL STACK DEVELOPMENT JOURNAL ✦
 
-\<p align="center">
-&#x20; \<img src="assets/full-stack-banner.png" width="100%" alt="Full Stack Development Aesthetic Banner">
-\</p>
+<p align="center">
+  <img src="../assets/Full-%20Stack%20Course.jfif" width="100%" alt="Full Stack Development Banner">
+</p>
 
-\<p align="center">
-&#x20; \<b>CS23403 · FULL STACK TECHNOLOGIES\</b>
-&#x20; \<br>
-&#x20; \<i>Exploring the art of building the web, one concept at a time.\</i>
-\</p>
+<p align="center">
+  **CS23403 · FULL STACK TECHNOLOGIES**
+  <br>
+  *Exploring the art of building the web, one concept at a time.*
+</p>
 
-\<p align="center">
-&#x20; 💻 Learn \&nbsp; ✦ \&nbsp; Code \&nbsp; ✦ \&nbsp; Create \&nbsp; ✦ \&nbsp; Innovate
-\</p>
+<p align="center">
+  💻 Learn ✦ Code ✦ Create ✦ Innovate
+</p>
 
 ---
 
@@ -26,40 +26,42 @@ From understanding the fundamentals of HTML, CSS and JavaScript to exploring bac
 
 ## 🎓 ACADEMIC DETAILS
 
-| Particulars   | Details                                     |
-| :------------ | :------------------------------------------ |
-| Student Name  | Naina Bawanthade                            |
-| Institution   | MIT Campus, Anna University                 |
-| Department    | Computer Science and Information Technology |
-| Course Code   | CS23403                                     |
-| Course Name   | Full Stack Technologies                     |
-| Academic Year | 2026–2027                                   |
+| Particulars | Details |
+|:---|:---|
+| **Student Name** | Naina Bawanthade |
+| **Institution** | MIT Campus, Anna University |
+| **Department** | Computer Science and Information Technology |
+| **Course Code** | CS23403 |
+| **Course Name** | Full Stack Technologies |
+| **Academic Year** | 2026–2027 |
 
 ---
 
 ## ✧ THE TECHNOLOGY UNIVERSE
 
-\<p align="center">   \<img src="assets/technology-stack.png" width="90%" alt="Technology Stack Illustration"> \</p>
+<p align="center">
+  <img src="../assets/Futuristic%20Big%20Data%20Cloud%20Storage%20by%20Zinetron%20_%20Creative%20Market.jfif" width="90%" alt="Technology Universe">
+</p>
 
-### FRONTEND DEVELOPMENT
+### 💻 FRONTEND DEVELOPMENT
 
 Creating beautiful and interactive user experiences.
 
 `HTML` · `CSS` · `JavaScript` · `React` · `Angular`
 
-### BACKEND DEVELOPMENT
+### ⚙️ BACKEND DEVELOPMENT
 
 Building application logic and server-side functionality.
 
 `Node.js` · `Express.js` · `REST APIs` · `Middleware`
 
-### DATABASE MANAGEMENT
+### 🗄️ DATABASE MANAGEMENT
 
 Storing, organizing and managing application data.
 
 `MongoDB` · `MySQL` · `Database Concepts`
 
-### DEVELOPMENT TOOLS
+### 🛠️ DEVELOPMENT TOOLS
 
 Writing, testing and managing code.
 
@@ -69,32 +71,36 @@ Writing, testing and managing code.
 
 ## ✦ MY LEARNING ROADMAP
 
-\<p align="center">   \<img src="assets/learning-roadmap.png" width="90%" alt="Full Stack Development Learning Roadmap"> \</p>
+<p align="center">
+  <img src="../assets/download.jfif" width="90%" alt="Full Stack Development Learning Roadmap">
+</p>
 
-| Stage | Learning Area                    |
-| :---: | -------------------------------- |
-|   01  | Web Development Fundamentals     |
-|   02  | HTML, CSS and JavaScript         |
-|   03  | Frontend Development             |
-|   04  | Backend Development              |
-|   05  | Node.js and Express.js           |
-|   06  | Database Management with MongoDB |
-|   07  | APIs and MVC Architecture        |
-|   08  | MEAN and MERN Stack              |
+| Stage | Learning Area |
+|:---:|---|
+| 01 | Web Development Fundamentals |
+| 02 | HTML, CSS and JavaScript |
+| 03 | Frontend Development |
+| 04 | Backend Development |
+| 05 | Node.js and Express.js |
+| 06 | Database Management with MongoDB |
+| 07 | APIs and MVC Architecture |
+| 08 | MEAN and MERN Stack |
 
 ---
 
 ## 📖 JOURNAL CONTENTS
 
-\<p align="center">   \<img src="assets/journal-aesthetic.png" width="80%" alt="Coding and Study Journal"> \</p>
+<p align="center">
+  <img src="../assets/Best%20study%20setup%20ideas%20for%20students%2C%20including%20aesthetic%20desk%20setup%2C%20budget%20study%20table%20inspiration%20and%20productive%20study%20space%20tips_.jfif" width="80%" alt="Study and Coding Journal">
+</p>
 
-**EXPERIMENT 01**
+### EXPERIMENT 01
 
-Foundation on Full Stack Development – Tools and Techniques
+**Foundation on Full Stack Development – Tools and Techniques**
 
-📅 07 December 2026
+📅 **Date:** 07 December 2026
 
-[→ Explore Experiment 01](Week-01.md)
+📂 [→ Explore Experiment 01](Week-01.md)
 
 ---
 
@@ -107,14 +113,18 @@ Foundation on Full Stack Development – Tools and Techniques
 
 ---
 
-\<p align="center">   \<img src="assets/footer-banner.png" width="75%" alt="Technology Decorative Footer"> \</p>
+<p align="center">
+  <img src="../assets/588775351332459504.jfif" width="75%" alt="Developer Journey">
+</p>
 
-\<h3 align="center">✦ THE JOURNEY OF A DEVELOPER ✦\</h3>
+<h3 align="center">✦ THE JOURNEY OF A DEVELOPER ✦</h3>
 
-\<p align="center">   \<i>"Every expert was once a beginner. Every great application started with a single line of code."\</i> \</p>
+<p align="center">
+  *"Every expert was once a beginner. Every great application started with a single line of code."*
+</p>
 
-\<p align="center">
-&#x20; Made with ♡, curiosity and code.
-&#x20; \<br>
-&#x20; \<b>FULL STACK TECHNOLOGIES · 2026–2027\</b>
-\</p>
+<p align="center">
+  Made with ♡, curiosity and code.
+  <br>
+  **FULL STACK TECHNOLOGIES · 2026–2027**
+</p>
