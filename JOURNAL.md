@@ -1,86 +1,120 @@
-# Full Stack Technologies – Lab Journal
+# ✦ MY FULL STACK DEVELOPMENT JOURNAL ✦
 
-**Course Code:** CS23403  
-**Course Name:** Full Stack Technologies  
-**Department:** Computer Science and Engineering  
-**Institution:** MIT Campus, Anna University
+\<p align="center">
+&#x20; \<img src="assets/full-stack-banner.png" width="100%" alt="Full Stack Development Aesthetic Banner">
+\</p>
 
----
+\<p align="center">
+&#x20; \<b>CS23403 · FULL STACK TECHNOLOGIES\</b>
+&#x20; \<br>
+&#x20; \<i>Exploring the art of building the web, one concept at a time.\</i>
+\</p>
 
-## Experiment 1: Installation of Full Stack Development Tools
-
-**Date:** 14-12-2026
-
-### Aim
-To install and configure the required software tools for full stack web development.
-
-### Software Requirements
-- Visual Studio Code
-- Node.js
-- MongoDB Community Server
-- MongoDB Shell (mongosh)
-- Express.js
-- Angular CLI
-
-### Procedure
-1. Installed Visual Studio Code.
-2. Installed Node.js and npm.
-3. Installed MongoDB Community Server and MongoDB Shell.
-4. Installed Express.js using `npm install express`.
-5. Installed Angular CLI using `npm install -g @angular/cli`.
-
-### Result
-Successfully installed and configured the essential tools required for full stack web development.
+\<p align="center">
+&#x20; 💻 Learn \&nbsp; ✦ \&nbsp; Code \&nbsp; ✦ \&nbsp; Create \&nbsp; ✦ \&nbsp; Innovate
+\</p>
 
 ---
 
-## Experiment 2: Node.js Program Execution
+## ♡ ABOUT THE JOURNAL
 
-**Date:** 14-12-2026
+Welcome to my Full Stack Development Journal!
 
-### Aim
-To execute JavaScript programs using Node.js.
+This repository represents my learning journey through the world of web development. It documents my observations, experiments, technical concepts, software tools and practical implementations.
 
-### Program
-```javascript
-console.log("Hello! Welcome to Node.js and Express.");
-```
+From understanding the fundamentals of HTML, CSS and JavaScript to exploring backend technologies, databases and modern development frameworks, this journal serves as a record of my technical learning and growth.
 
-### Output
-```text
-Hello! Welcome to Node.js and Express.
-```
+## 🎓 ACADEMIC DETAILS
 
-### Result
-Successfully executed a JavaScript program using Node.js.
+| Particulars   | Details                                     |
+| :------------ | :------------------------------------------ |
+| Student Name  | Naina Bawanthade                            |
+| Institution   | MIT Campus, Anna University                 |
+| Department    | Computer Science and Information Technology |
+| Course Code   | CS23403                                     |
+| Course Name   | Full Stack Technologies                     |
+| Academic Year | 2026–2027                                   |
 
 ---
 
-## Experiment 3: Express.js Server Creation
+## ✧ THE TECHNOLOGY UNIVERSE
 
-**Date:** 14-12-2026
+\<p align="center">   \<img src="assets/technology-stack.png" width="90%" alt="Technology Stack Illustration"> \</p>
 
-### Aim
-To create and run a basic web server using Express.js.
+### FRONTEND DEVELOPMENT
 
-### Program
-```javascript
-const express = require('express');
-const app = express();
+Creating beautiful and interactive user experiences.
 
-app.get('/', (req, res) => {
-    res.send('Hello! My first Express Server is running.');
-});
+`HTML` · `CSS` · `JavaScript` · `React` · `Angular`
 
-app.listen(3000, () => {
-    console.log('Server running at http://localhost:3000');
-});
-```
+### BACKEND DEVELOPMENT
 
-### Output
-```text
-Server running at http://localhost:3000
-```
+Building application logic and server-side functionality.
 
-### Result
-Successfully created and executed a basic Express.js web server.
+`Node.js` · `Express.js` · `REST APIs` · `Middleware`
+
+### DATABASE MANAGEMENT
+
+Storing, organizing and managing application data.
+
+`MongoDB` · `MySQL` · `Database Concepts`
+
+### DEVELOPMENT TOOLS
+
+Writing, testing and managing code.
+
+`VS Code` · `Git` · `GitHub` · `Chrome` · `Command Prompt`
+
+---
+
+## ✦ MY LEARNING ROADMAP
+
+\<p align="center">   \<img src="assets/learning-roadmap.png" width="90%" alt="Full Stack Development Learning Roadmap"> \</p>
+
+| Stage | Learning Area                    |
+| :---: | -------------------------------- |
+|   01  | Web Development Fundamentals     |
+|   02  | HTML, CSS and JavaScript         |
+|   03  | Frontend Development             |
+|   04  | Backend Development              |
+|   05  | Node.js and Express.js           |
+|   06  | Database Management with MongoDB |
+|   07  | APIs and MVC Architecture        |
+|   08  | MEAN and MERN Stack              |
+
+---
+
+## 📖 JOURNAL CONTENTS
+
+\<p align="center">   \<img src="assets/journal-aesthetic.png" width="80%" alt="Coding and Study Journal"> \</p>
+
+**EXPERIMENT 01**
+
+Foundation on Full Stack Development – Tools and Techniques
+
+📅 07 December 2026
+
+[→ Explore Experiment 01](Week-01.md)
+
+---
+
+## ✧ WHAT THIS JOURNAL REPRESENTS
+
+- **Explore:** Understand new concepts and technologies.
+- **Experiment:** Gain practical experience through hands-on activities.
+- **Build:** Apply technical knowledge to real-world problems.
+- **Improve:** Develop programming and problem-solving skills.
+
+---
+
+\<p align="center">   \<img src="assets/footer-banner.png" width="75%" alt="Technology Decorative Footer"> \</p>
+
+\<h3 align="center">✦ THE JOURNEY OF A DEVELOPER ✦\</h3>
+
+\<p align="center">   \<i>"Every expert was once a beginner. Every great application started with a single line of code."\</i> \</p>
+
+\<p align="center">
+&#x20; Made with ♡, curiosity and code.
+&#x20; \<br>
+&#x20; \<b>FULL STACK TECHNOLOGIES · 2026–2027\</b>
+\</p>
