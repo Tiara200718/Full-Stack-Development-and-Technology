@@ -1,6 +1,11 @@
 # EXPERIMENT 1: FOUNDATION ON FULL STACK DEVELOPMENT – TOOLS AND TECHNIQUES
 
+**Course Code:** CS23403  
+**Course Name:** Full Stack Technologies  
+**Experiment No.:** 01  
 **Date:** 07 December 2026
+
+---
 
 ## 1. AIM
 
@@ -30,7 +35,7 @@ A web application generally consists of three major components:
 
 ## 4. COMPONENTS OF FULL STACK DEVELOPMENT
 
-### A. Frontend Development
+### 4.1 Frontend Development
 
 Frontend development refers to the client-side part of a website that users can see and interact with. It focuses on the design, layout, appearance and functionality of a website.
 
@@ -40,7 +45,7 @@ The main technologies used are:
 2. **CSS (Cascading Style Sheets):** Used to design and style web pages by adding colours, fonts, layouts and backgrounds.
 3. **JavaScript:** Used to make web pages interactive and dynamic.
 
-### B. Backend Development
+### 4.2 Backend Development
 
 Backend development refers to the server-side part of a web application. It manages application logic, processes user requests and communicates with databases.
 
@@ -54,7 +59,7 @@ The backend performs the following functions:
 
 Common backend technologies include Node.js, Python, Java, PHP and frameworks such as Express.js.
 
-### C. Database Management
+### 4.3 Database Management
 
 A database is used to store, organize and manage information required by a web application.
 
@@ -97,52 +102,4 @@ MVC architecture improves code organization, reusability and maintainability.
 
 A technology stack is a combination of technologies used to develop a web application.
 
-### MEAN Stack
-
-- MongoDB – Database
-- Express.js – Backend framework
-- Angular – Frontend framework
-- Node.js – JavaScript runtime environment
-
-### MERN Stack
-
-- MongoDB – Database
-- Express.js – Backend framework
-- React.js – Frontend library
-- Node.js – JavaScript runtime environment
-
-Both stacks are used to develop dynamic and interactive web applications.
-
-## 9. WORKING PRINCIPLE OF FULL STACK DEVELOPMENT
-
-The working process of a full stack web application is as follows:
-
-1. The user interacts with the frontend through a web browser.
-2. The frontend sends a request to the backend server.
-3. The backend processes the request.
-4. The backend communicates with the database whenever required.
-5. The database returns the requested information.
-6. The backend sends the response to the frontend.
-7. The frontend displays the result to the user.
-
-## 10. APPLICATIONS OF FULL STACK DEVELOPMENT
-
-1. E-commerce websites.
-2. Online banking applications.
-3. Social networking platforms.
-4. Online learning management systems.
-5. Hospital management systems.
-6. Online booking and reservation systems.
-
-## 11. ADVANTAGES
-
-1. Helps in developing complete web applications.
-2. Reduces dependency between different development teams.
-3. Improves code reusability.
-4. Supports faster development.
-5. Provides better integration between frontend and backend.
-6. Makes application maintenance easier.
-
-## 12. RESULT
-
-Thus, the fundamentals of full stack development, various tools and technologies, frontend and backend components, database management, MVC architecture and MEAN/MERN technology stacks were studied and understood.
+### 8
