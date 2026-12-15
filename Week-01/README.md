@@ -102,4 +102,52 @@ MVC architecture improves code organization, reusability and maintainability.
 
 A technology stack is a combination of technologies used to develop a web application.
 
-### 8
+### 8.1 MEAN Stack
+
+- MongoDB – Database
+- Express.js – Backend framework
+- Angular – Frontend framework
+- Node.js – JavaScript runtime environment
+
+### 8.2 MERN Stack
+
+- MongoDB – Database
+- Express.js – Backend framework
+- React.js – Frontend library
+- Node.js – JavaScript runtime environment
+
+Both stacks are used to develop dynamic and interactive web applications.
+
+## 9. WORKING PRINCIPLE OF FULL STACK DEVELOPMENT
+
+The working process of a full stack web application is as follows:
+
+1. The user interacts with the frontend through a web browser.
+2. The frontend sends a request to the backend server.
+3. The backend processes the request.
+4. The backend communicates with the database whenever required.
+5. The database returns the requested information.
+6. The backend sends the response to the frontend.
+7. The frontend displays the result to the user.
+
+## 10. APPLICATIONS OF FULL STACK DEVELOPMENT
+
+1. E-commerce websites.
+2. Online banking applications.
+3. Social networking platforms.
+4. Online learning management systems.
+5. Hospital management systems.
+6. Online booking and reservation systems.
+
+## 11. ADVANTAGES
+
+1. Helps in developing complete web applications.
+2. Reduces dependency between different development teams.
+3. Improves code reusability.
+4. Supports faster development.
+5. Provides better integration between frontend and backend.
+6. Makes application maintenance easier.
+
+## 12. RESULT
+
+Thus, the fundamentals of full stack development, various tools and technologies, frontend and backend components, database management, MVC architecture and MEAN/MERN technology stacks were studied and understood.
