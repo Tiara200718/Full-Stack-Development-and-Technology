@@ -23,10 +23,12 @@ The Vite development server started successfully.
 ## 4. Screenshots
 
 ### React Installation
-![React Installation](react-installation.png)
+<img width="817" height="1080" alt="react1" src="https://github.com/user-attachments/assets/09c47663-408d-4d9d-b4d8-0d42852699e8" />
+
 
 ### React Application Output
-![React Browser Output](react-browser.png)
+<img width="1597" height="1023" alt="react" src="https://github.com/user-attachments/assets/d65065e6-18ee-47d5-8d7c-cbc572cca5a9" />
+
 
 ## 5. Result
 Thus, React was successfully created and executed using Vite.
