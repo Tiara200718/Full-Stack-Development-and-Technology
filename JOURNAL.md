@@ -1,7 +1,10 @@
 # ✦ MY FULL STACK DEVELOPMENT JOURNAL ✦
 
 <p align="center">
-  <strong>CS23403 · FULL STACK TECHNOLOGIES</strong>
+  <strong>
+    <span style="color:#A78BFA;">CS23403</span>
+    <span style="color:#67E8F9;"> · FULL STACK TECHNOLOGIES</span>
+  </strong>
 </p>
 
 <p align="center">
@@ -9,12 +12,21 @@
 </p>
 
 <p align="center">
-  💻 Learn ✦ Code ✦ Create ✦ Innovate
+  <span style="color:#A78BFA;">💻 Learn</span> ✦
+  <span style="color:#67E8F9;">Code</span> ✦
+  <span style="color:#E879F9;">Create</span> ✦
+  <span style="color:#C4B5FD;">Innovate</span>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/COURSE-CS23403-A78BFA?style=flat-square" />
+  <img src="https://img.shields.io/badge/TECHNOLOGY-FULL_STACK-67E8F9?style=flat-square" />
+  <img src="https://img.shields.io/badge/ACADEMIC_YEAR-2026--2027-E879F9?style=flat-square" />
 </p>
 
 ---
 
-## ♡ ABOUT THE JOURNAL
+<h2><span style="color:#A78BFA;">♡ ABOUT THE JOURNAL</span></h2>
 
 Welcome to my Full Stack Development Journal!
 
@@ -22,7 +34,7 @@ This repository represents my learning journey through the world of web developm
 
 From understanding the fundamentals of HTML, CSS and JavaScript to exploring backend technologies, databases and modern development frameworks, this journal serves as a record of my technical learning and growth.
 
-## 🎓 ACADEMIC DETAILS
+<h2><span style="color:#C4B5FD;">🎓 ACADEMIC DETAILS</span></h2>
 
 | Particulars | Details |
 |:---|:---|
@@ -35,27 +47,27 @@ From understanding the fundamentals of HTML, CSS and JavaScript to exploring bac
 
 ---
 
-## ✧ THE TECHNOLOGY UNIVERSE
+<h2><span style="color:#A78BFA;">✧ THE TECHNOLOGY UNIVERSE</span></h2>
 
-### 💻 FRONTEND DEVELOPMENT
+<h3><span style="color:#67E8F9;">💻 FRONTEND DEVELOPMENT</span></h3>
 
 Creating beautiful and interactive user experiences.
 
 `HTML` · `CSS` · `JavaScript` · `React` · `Angular`
 
-### ⚙️ BACKEND DEVELOPMENT
+<h3><span style="color:#C4B5FD;">⚙️ BACKEND DEVELOPMENT</span></h3>
 
 Building application logic and server-side functionality.
 
 `Node.js` · `Express.js` · `REST APIs` · `Middleware`
 
-### 🗄️ DATABASE MANAGEMENT
+<h3><span style="color:#E879F9;">🗄️ DATABASE MANAGEMENT</span></h3>
 
 Storing, organizing and managing application data.
 
 `MongoDB` · `MySQL` · `Database Concepts`
 
-### 🛠️ DEVELOPMENT TOOLS
+<h3><span style="color:#67E8F9;">🛠️ DEVELOPMENT TOOLS</span></h3>
 
 Writing, testing and managing code.
 
@@ -63,52 +75,10 @@ Writing, testing and managing code.
 
 ---
 
-## ✦ MY LEARNING ROADMAP
+<h2><span style="color:#C4B5FD;">✦ MY LEARNING ROADMAP</span></h2>
 
 | Stage | Learning Area |
 |:---:|:---|
-| 01 | Web Development Fundamentals |
-| 02 | HTML, CSS and JavaScript |
-| 03 | Frontend Development |
-| 04 | Backend Development |
-| 05 | Node.js and Express.js |
-| 06 | Database Management with MongoDB |
-| 07 | APIs and MVC Architecture |
-| 08 | MEAN and MERN Stack |
-
----
-
-## 📖 JOURNAL CONTENTS
-
-### EXPERIMENT 01
-
-**Foundation on Full Stack Development – Tools and Techniques**
-
-📅 **Date:** 07 December 2026
-
-📂 [→ Explore Experiment 01](Week-01.md)
-
----
-
-## ✧ WHAT THIS JOURNAL REPRESENTS
-
-- **Explore:** Understand new concepts and technologies.
-- **Experiment:** Gain practical experience through hands-on activities.
-- **Build:** Apply technical knowledge to real-world problems.
-- **Improve:** Develop programming and problem-solving skills.
-
----
-
-<h3 align="center">✦ THE JOURNEY OF A DEVELOPER ✦</h3>
-
-<p align="center">
-  <em>"Every expert was once a beginner. Every great application started with a single line of code."</em>
-</p>
-
-<p align="center">
-  Made with ♡, curiosity and code.
-</p>
-
-<p align="center">
-  <strong>FULL STACK TECHNOLOGIES · 2026–2027</strong>
-</p>
+| <span style="color:#A78BFA;">01</span> | Web Development Fundamentals |
+| <span style="color:#A78BFA;">02</span> | HTML, CSS and JavaScript |
+| <span style="color:#A
