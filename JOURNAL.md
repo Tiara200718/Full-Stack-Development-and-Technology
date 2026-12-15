@@ -98,7 +98,7 @@ Writing, testing and managing code.
 
 📅 **Date:** 07 December 2026
 
-📂 [→ Explore Experiment 01](Journal/Week-01.md)
+📂 [→ Explore Experiment 01](Week-01/README.md)
 
 ---
 
