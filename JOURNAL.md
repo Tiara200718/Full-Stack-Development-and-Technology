@@ -81,4 +81,46 @@ Writing, testing and managing code.
 |:---:|:---|
 | <span style="color:#A78BFA;">01</span> | Web Development Fundamentals |
 | <span style="color:#A78BFA;">02</span> | HTML, CSS and JavaScript |
-| <span style="color:#A
+| <span style="color:#A78BFA;">03</span> | Frontend Development |
+| <span style="color:#A78BFA;">04</span> | Backend Development |
+| <span style="color:#A78BFA;">05</span> | Node.js and Express.js |
+| <span style="color:#A78BFA;">06</span> | Database Management with MongoDB |
+| <span style="color:#A78BFA;">07</span> | APIs and MVC Architecture |
+| <span style="color:#A78BFA;">08</span> | MEAN and MERN Stack |
+
+---
+
+<h2><span style="color:#A78BFA;">📖 JOURNAL CONTENTS</span></h2>
+
+<h3><span style="color:#67E8F9;">EXPERIMENT 01</span></h3>
+
+**Foundation on Full Stack Development – Tools and Techniques**
+
+📅 **Date:** 07 December 2026
+
+📂 [→ Explore Experiment 01](Week-01.md)
+
+---
+
+<h2><span style="color:#E879F9;">✧ WHAT THIS JOURNAL REPRESENTS</span></h2>
+
+- <span style="color:#A78BFA;">**Explore:**</span> Understand new concepts and technologies.
+- <span style="color:#67E8F9;">**Experiment:**</span> Gain practical experience through hands-on activities.
+- <span style="color:#C4B5FD;">**Build:**</span> Apply technical knowledge to real-world problems.
+- <span style="color:#E879F9;">**Improve:**</span> Develop programming and problem-solving skills.
+
+---
+
+<h2 align="center"><span style="color:#A78BFA;">✦ THE JOURNEY OF A DEVELOPER ✦</span></h2>
+
+<p align="center">
+  <em>"Every expert was once a beginner. Every great application started with a single line of code."</em>
+</p>
+
+<p align="center">
+  <span style="color:#C4B5FD;">Made with ♡, curiosity and code.</span>
+</p>
+
+<p align="center">
+  <strong><span style="color:#67E8F9;">FULL STACK TECHNOLOGIES · 2026–2027</span></strong>
+</p>
