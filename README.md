@@ -115,7 +115,7 @@ This repository contains notes, JavaScript programs, practical experiments, and 
 
 | S.No | Experiment | Status |
 |---|---|---|
-| 1 | Software and Framework Installation | ⬜ |
+| 1 | Software and Framework Installation | ☑️ |
 | 2 | JavaScript Functions, Arrays, Strings and Objects | ⬜ |
 | 3 | Node.js and Express Installation | ⬜ |
 | 4 | Node.js Modules | ⬜ |
