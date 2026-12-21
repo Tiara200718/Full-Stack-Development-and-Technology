@@ -120,6 +120,8 @@ The following screenshot shows the interface of the Student Record Explorer appl
 
 <img width="1899" height="960" alt="image" src="https://github.com/user-attachments/assets/68f76bb6-1bfe-4209-a1ef-b2ed60cf980f" />
 
+<img width="1557" height="955" alt="image" src="https://github.com/user-attachments/assets/88b81ef1-1776-4ccd-9870-60d1560d777b" />
+
 
 ## 10. Conclusion
 
