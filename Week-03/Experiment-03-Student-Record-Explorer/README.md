@@ -114,6 +114,13 @@ The project can be published using GitHub Pages.
 
 A working student record management application that supports adding, searching, deleting, calculating statistics, importing JSON and exporting JSON.
 
+### Dashboard Preview
+
+The following screenshot shows the interface of the Student Record Explorer application.
+
+<img width="1899" height="960" alt="image" src="https://github.com/user-attachments/assets/68f76bb6-1bfe-4209-a1ef-b2ed60cf980f" />
+
+
 ## 10. Conclusion
 
 The experiment successfully demonstrates the practical application of JavaScript functions, arrays, strings, objects and browser-based file handling through a Student Record Explorer application.
